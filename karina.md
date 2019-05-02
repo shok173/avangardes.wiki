@@ -1,0 +1,1 @@
+![](https://uchastniki.com/wp-content/uploads/2016/08/strimersha-karina14.jpg)
