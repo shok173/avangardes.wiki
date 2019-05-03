@@ -1,0 +1,1 @@
+![](https://downloader.disk.yandex.ru/preview/4dd77faee0dba3ca4158c524e416942f59dc8f4116a38d7e78297742976e8708/5ccc7c5a/zZ3I_vUj4jUp3NCInTUn90-LDMZm8rW54uX7ZafI52zb631WHAVaH5gHB5rxemHb41xV8dMONK6YPStBWdtzxA%3D%3D?uid=0&filename=original.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&tknv=v2&size=2048x2048)
